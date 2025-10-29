@@ -1,0 +1,29 @@
+version = 1
+revision = 2
+requires-python = ">=3.10"
+
+[manifest]
+overrides = [{ name = "pyspark", marker = "sys_platform == 'never'" }]
+
+[[package]]
+name = "databricks-bundles"
+version = "0.274.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/4a/0c/4d95c1bc424092655117807a7efba8b4f0101aad93e284de6f70b0df2e47/databricks_bundles-0.274.0.tar.gz", hash = "sha256:789f83c17730b83bc7889c20eb292e31d2fe3d9ae2a71c91a4acfea45a278120", size = 80823, upload-time = "2025-10-22T11:09:00.266Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/28/94/2c21a124ee72c961bb9af43d0d17e9aaa9c7a8da630a12c04bcf7be82ab4/databricks_bundles-0.274.0-py3-none-any.whl", hash = "sha256:24d18939efb87e3718ecd24a88e7933ad400d81abeb2ea9172b1381f5b928a3c", size = 165748, upload-time = "2025-10-22T11:08:58.275Z" },
+]
+
+[[package]]
+name = "sura-dab-112"
+source = { editable = "." }
+
+[package.dev-dependencies]
+dev = [
+    { name = "databricks-bundles" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [{ name = "databricks-bundles", specifier = "==0.274.0" }]
